@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مشروع التك مجموعه 1 صف ثاني اعدادي</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="card">
+    
+    <div class="page active">
+      <div class="badge">الصفحة الأولى</div>
+      <h2>الوحدة الأولى الذكاء الاصطناعي وحماية بياناتنا الرقمية</h2>
+      
+      <div class="image-container">
+        <img src="img1.jpeg" alt="">
+      </div>
+      
+      <p class="desc">تصفح محتويات الوحدة الأولى واضغط على التالي للانتقال صفخات الاخري</p>
+    </div>
+
+    <div class="page">
+      <div class="badge">الصفحة الثانيه </div>
+      <h2>الوحدة الثانيه تصميم و انشاء مواقع الويب </h2>
+      
+      <div class="image-container">
+        <img src="img2.jpeg" alt="">
+      </div>
+      
+      <p class="desc">تصفح محتويات الوحدة الثانيه واضغط على التالي للانتقال صفخات الاخري</p>
+    </div>
+
+    <div class="page">
+      <div class="badge">الصفحة الثالثه</div>
+      <h2>الوحدة الثالثة البرمجه و الذكاء الاصتناعي</h2>
+      
+      <div class="image-container">
+        <img src="img3.jpeg" alt="">
+      </div>
+      
+      <p class="desc">تصفح محتويات الوحدة الثالثه واضغط على التالي للانتقال صفخات الاخري</p>
+    </div>
+
+    <div class="page">
+      <div class="badge">الصفحة الرابعه</div>
+      <h2>الوحدة الرابعه لغه البايثون    </h2>
+      
+      <div class="image-container">
+        <img src="img4.jpeg" alt="">
+      </div>
+      
+      <p class="desc">تصفح محتويات الوحدة الرابعه واضغط على التالي للانتقال صفخات الاخري</p>
+    </div>
+
+    <div class="page">
+      <div class="badge">الصفحة الخامسه</div>
+      <h2>اشياء تعلمنها من التك </h2>
+      
+      <div class="image-container">
+        <img src="img5.jpeg" alt="">
+      </div>
+      <p class="desc">التك اتعلمنا منها اشياء عديده و تعملنا من مس داليا اشاء جديده</p>
+    </div>
+
+    <div class="page">
+      <div class="badge">الصفحة السادسه</div>
+      <h2> شاركو في المشروع</h2>
+      <p class="voice-hint">اضغط على زر الصوت بجانب كل اسم للاستماع إلى ما استفدناه في حياتنا اليومية من التكنولوجيا:</p>
+
+      <div class="team-voices">
+        <div class="member-row">
+          <span class="member-name">꧁ 𝒜𝒹𝒶𝓂 ꧂</span>
+          <button type="button" class="voice-btn" onclick="toggleAudio('audio-adam', this)">
+            <span class="icon">▶</span>
+            <span class="label">استمع</span>
+          </button>
+          <audio id="audio-adam" src="ad.mp4"></audio>
+        </div>
+
+        <div class="member-row">
+          <span class="member-name">꧁ 𝑀𝑜𝒽𝒶𝓂𝑒𝒹 ꧂</span>
+          <button type="button" class="voice-btn" onclick="toggleAudio('audio-mohamed', this)">
+            <span class="icon">▶</span>
+            <span class="label">استمع</span>
+          </button>
+          <audio id="audio-mohamed" src="mo.mp4"></audio>
+        </div>
+
+        <div class="member-row">
+          <span class="member-name">꧁ 𝒴𝒶𝓇𝒶 ꧂</span>
+          <button type="button" class="voice-btn" onclick="toggleAudio('audio-yara', this)">
+            <span class="icon">▶</span>
+            <span class="label">استمع</span>
+          </button>
+          <audio id="audio-yara" src="yr.mp4"></audio>
+        </div>
+
+        <div class="member-row">
+          <span class="member-name">꧁ 𝒟𝒾𝓃𝒶 ꧂</span>
+          <button type="button" class="voice-btn" onclick="toggleAudio('audio-dina', this)">
+            <span class="icon">▶</span>
+            <span class="label">استمع</span>
+          </button>
+          <audio id="audio-dina" src="di.mp4"></audio>
+        </div>
+
+        <div class="member-row">
+          <span class="member-name">꧁ 𝒴𝒶𝓈𝓈𝑒𝓃 ꧂</span>
+          <button type="button" class="voice-btn" onclick="toggleAudio('audio-yassen', this)">
+            <span class="icon">▶</span>
+            <span class="label">استمع</span>
+          </button>
+          <audio id="audio-yassen" src="ya.mp4"></audio>
+        </div>
+      </div>
+
+      <p class="desc team-footer">طلاب مجموعه 1 تحت اشراف مس داليا</p>
+    </div>
+
+    <div class="buttons">
+      <button id="prevBtn" onclick="changePage(-1)" disabled>السابق</button>
+      <span id="page-num">1 / 6</span>
+      <button id="nextBtn" onclick="changePage(1)">التالي</button>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
